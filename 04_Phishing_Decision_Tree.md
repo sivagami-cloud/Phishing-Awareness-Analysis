@@ -80,12 +80,6 @@ Action:
 - Follow the organisation's incident-response procedure.
 Important: Domain blocking and security-control changes should be performed only by authorised personnel.
 
-## 5. Quick Reference Table
-| Classification | Meaning | Required Action |
-| Safe | Verified and no suspicious indicators | Close |
-| Suspicious | Warning signs or incomplete verification | Warn User |
-| Malicious | Malicious activity confirmed | Block Domain & Escalate |
-
 ## 6. Important Guidelines
 - Do not classify an email as malicious based only on one warning sign.
 - Do not click suspicious links to test them.
