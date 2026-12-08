@@ -1,38 +1,36 @@
-# Phishing-Awareness-Analysis
-A practical cybersecurity project focused on phishing awareness, email threat analysis, and phishing triage procedures.
+# Phishing Triage Toolkit
+Cyber Security – Project 3
 
 ## Project Overview
-
-The Phishing Triage Toolkit is a cybersecurity awareness project focused on identifying, analysing and responding to suspicious emails and other phishing attempts.
-The main objective is to develop a simple and practical triage process that helps non-expert users recognise phishing indicators and decide what action should be taken.
+The Phishing Triage Toolkit is an educational cybersecurity project focused on identifying, analysing and responding to phishing threats.
+The project provides a structured approach to help non-technical users recognise suspicious emails, examine sender information, identify suspicious URLs and determine appropriate actions.
 
 ## Project Objectives
+1. Identify common phishing techniques.
+2. Recognise suspicious email characteristics.
+3. Examine email headers and sender information.
+4. Identify suspicious URLs and misleading domains.
+5. Develop a phishing red-flag checklist.
+6. Create a decision tree for handling incoming threats.
+7. Understand appropriate responses to phishing attempts.
 
-- Identify common phishing techniques.
-- Recognise suspicious email characteristics.
-- Analyse sender information and email headers.
-- Identify suspicious URLs and misleading subdomains.
-- Develop a red-flag checklist for employees.
-- Create a decision tree for handling incoming threats.
-- Understand appropriate responses to phishing attempts.
+## Project Files
+### 01 – Phishing Triage Checklist
+A practical checklist to help users identify suspicious emails and recognise phishing indicators.
 
-## Key Deliverables
+### 02 – Email Header Analysis
+Explains how to examine From, Reply-To and Return-Path fields and understand email authentication mechanisms.
 
-1. **Phishing Red-Flag Checklist** – A checklist to identify suspicious messages.
-2. **Email Header Analysis** – Procedures for checking From, Return-Path and Reply-To fields.
-3. **URL and Domain Analysis** – Identifying suspicious links, lookalike domains and misleading subdomains.
-4. **Phishing Triage Decision Tree** – A decision-making process for classifying incoming threats.
-5. **Sample Case Studies** – Practical examples of common phishing scenarios.
+### 03 – URL and Domain Analysis
+Covers suspicious URLs, misleading domains, subdomains and common domain-based phishing techniques.
 
-## Phishing Triage Classification
+### 04 – Phishing Decision Tree
+Provides a structured process for classifying emails and selecting appropriate actions.
 
-| Classification | Recommended Action |
-| Safe | Close |
-| Suspicious | Warn User |
-| Malicious | Block and Escalate |
+### 05 – Sample Phishing Case Studies
+Presents fictional phishing scenarios and demonstrates how to apply the triage process.
 
 ## Topics Covered
-
 - Phishing and Social Engineering
 - Spear Phishing and Whaling
 - Smishing, Vishing and Quishing
@@ -40,25 +38,14 @@ The main objective is to develop a simple and practical triage process that help
 - SPF, DKIM and DMARC
 - Typosquatting and Homoglyphs
 - Suspicious Subdomains
-- Business Email Compromise (BEC)
+- Business Email Compromise
 - Phishing Prevention and Awareness
 
-## Tools and Concepts
-
-- Email Header Analysis
-- URL and Domain Inspection
-- Email Authentication Concepts
-- Cybersecurity Awareness Practices
-- GitHub for Project Documentation
-
 ## Ethical Considerations
-
-This project is intended for educational and cybersecurity awareness purposes. Sample phishing scenarios use fictional details and are not intended to target real individuals or organisations.
+This project is intended for educational and cybersecurity awareness purposes. The sample scenarios use fictional details and are not intended to target real individuals or organisations.
 
 ## Expected Outcome
-
-The project aims to help users identify suspicious communications, verify unexpected requests and report potential phishing attempts through a structured triage process.
+The project aims to help users identify suspicious communications, verify unexpected requests and report potential threats through a structured phishing triage process.
 
 ## Conclusion
-
-Phishing awareness is an important part of organisational cybersecurity. By following the principles of **Pause, Verify and Report**, employees can help reduce security risks and strengthen the human firewall.
+Phishing awareness is an important part of organisational cybersecurity. Following the principles of Pause, Verify and Report can help reduce security risks and improve organisational security awareness.
